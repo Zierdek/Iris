@@ -1,0 +1,7 @@
+# Scripts must keep Unix line endings, also when someone checks this out on Windows.
+gradlew text eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.jpg binary

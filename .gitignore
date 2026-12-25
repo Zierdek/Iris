@@ -1,0 +1,30 @@
+# Build output
+.gradle/
+.kotlin/
+build/
+.cxx/
+*.apk
+*.aab
+
+# Belongs to one computer, not to the project
+local.properties
+.idea/
+*.iml
+.DS_Store
+__pycache__/
+*.log
+
+# Secrets: signing keys, tokens, passwords
+*.jks
+*.keystore
+keystore.properties
+.env
+token
+
+# About you and your camera: probe reports, places you have been, photos
+probe-*.txt
+*.gpx
+track.csv
+*.RW2
+*.MP4
+*.MTS
